@@ -3,7 +3,7 @@ traefik:
   image:
     registry: docker.io
     repository: traefik
-    tag: 3.8.2
+    tag: 3.8.3
     pullPolicy: IfNotPresent
 
   globalArguments:
